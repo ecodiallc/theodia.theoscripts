@@ -49,3 +49,9 @@ See the [Theoscript syntax documentation](https://github.com/ecodiallc/theodia.t
 
 - `theodia.examples` — sample scripts demonstrating the Theoscript syntax.
 - `theodia.chapter-statistics` — counts the words and sentences in a chapter.
+
+### Download Theodia.app
+
+- [App Store](https://apps.apple.com/us/app/theodia/id6783143344)
+- [Google Play](https://play.google.com/store/apps/details?id=com.ecodia.theodia)
+
